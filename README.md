@@ -1,4 +1,4 @@
-\# Agentic Routing with RAG and LLM-only Responses
+# Agentic Routing with RAG and LLM-only Responses
 
 
 
@@ -6,7 +6,7 @@ A simple example of an agentic routing layer that receives a user query and deci
 
 
 
-\## Pipeline
+## Pipeline
 
 
 
@@ -14,7 +14,7 @@ Documents (.pdf) → document loader → chunking → FAISS vector database → 
 
 
 
-\## Knowledge Base
+## Knowledge Base
 
 
 
@@ -22,19 +22,19 @@ The FAISS vector database contains documents related to AI governance:
 
 
 
-\- \*\*NIST AI Risk Management Framework (AI RMF 1.0)\*\*
+- **NIST AI Risk Management Framework (AI RMF 1.0)**
 
-&nbsp; https://www.nist.gov/itl/ai-risk-management-framework
-
-
-
-\- \*\*EU Artificial Intelligence Act (Regulation (EU) 2024/1689)\*\*
-
-&nbsp; https://eur-lex.europa.eu/
+https://www.nist.gov/itl/ai-risk-management-framework
 
 
 
-\## Requirements
+- **EU Artificial Intelligence Act (Regulation (EU) 2024/1689)**
+
+https://eur-lex.europa.eu/
+
+
+
+## Requirements
 
 
 
@@ -42,17 +42,17 @@ To run the notebook, an OpenAI API key is required.
 
 
 
-\### Environment Setup
+### Environment Setup
 
 
 
-1\. Create a `.env` file in the project root directory
+1. Create a `.env` file in the project root directory
 
-2\. Add the following variable:
+2. Add the following variable:
 
 
 
-OPENAI\_API\_KEY=your\_api\_key\_here
+OPENAI_API_KEY=your_api_key_here
 
 
 
@@ -60,7 +60,7 @@ Without this variable, the notebook can be viewed but cannot be executed.
 
 
 
-\### Python Dependencies
+### Python Dependencies
 
 
 
