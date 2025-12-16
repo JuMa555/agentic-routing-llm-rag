@@ -51,9 +51,9 @@ To run the notebook, an OpenAI API key is required.
 2. Add the following variable:
 
 
-
+```
 OPENAI_API_KEY=your_api_key_here
-
+```
 
 
 Without this variable, the notebook can be viewed but cannot be executed.
@@ -67,7 +67,7 @@ Without this variable, the notebook can be viewed but cannot be executed.
 Python 3.10+ is required, along with the following packages:
 
 
-
+```
 pip install
 
 openai
@@ -85,4 +85,5 @@ langchain-text-splitters
 faiss-cpu
 
 pypdf
+```
 
